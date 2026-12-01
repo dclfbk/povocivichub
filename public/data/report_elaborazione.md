@@ -260,7 +260,7 @@ _Generato automaticamente da `python_pipeline/build_data.py`._
 | Luoghi di interesse storico/artistico/naturalistico e fontane | 18 | Piazza di Oltrecastello - via Ronchi | OSM | way/280643517 | nuovo PoI | segnalata dalla Circoscrizione (revisione, riga 531) |
 | Luoghi di interesse storico/artistico/naturalistico e fontane | 19 | Monte Celva | OSM | node/391038683 | nuovo PoI | vetta (natural=peak "Cima Celva"), separata dal sentiero dei cento scalini (2026-11-24) |
 | Percorsi escursionistici | 8 | Sentiero dei cento scalini | OSM | node/1764960513 | nuovo PoI | imbocco in basso (~849 m) dei gradini in galleria "Sentiero 100 scalini" (way/164887380, way/307646413); arrivo node/3128444686 (~870 m). Sentiero diverso dal 419 (confermato 2026-11-24) |
-| Aree sportive | 17 | Tavolo da ping pong Cimirlo | manuale |  | nuovo PoI (assente in OSM) | riga 533 del foglio della Circoscrizione; posizione indicativa: il dataset del Comune "Impianti sportivi ad accesso libero" dà un solo punto per tutto il Parco del Cimirlo (46.070108, 11.185229) |
+| Aree sportive | 17 | Tavolo da ping pong Cimirlo | manuale |  | nuovo PoI (assente in OSM) | riga 533 del foglio della Circoscrizione; posizione confermata (2026-12-01) |
 | Aree sportive | 18 | Campo da bocce Cimirlo | manuale |  | nuovo PoI (assente in OSM) | riga 534 del foglio della Circoscrizione; posizione confermata (2026-12-01) |
 
 ## 2. Arricchimento Dati (Wikidata)
@@ -288,7 +288,7 @@ _Generato automaticamente da `python_pipeline/build_data.py`._
 |---|---|---|---|
 | cross_civic | 1.0 | 90.0 | 75 |
 | residenti | 0.8 | 78.0 | 113 |
-| occasionali | 0.6 | 53.2 | 134 |
+| occasionali | 0.6 | 53.3 | 134 |
 | pendolari | 0.4 | 62.0 | 60 |
 
 ## 5. Anomalie Rilevate
