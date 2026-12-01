@@ -13,11 +13,11 @@ _Generato automaticamente da `python_pipeline/build_data.py`._
 - PoI solo OSM (nessun corrispondente locale): **434**
 - PoI iniettati manualmente (assenti da OSM e dal dataset locale): **0**
 - Impianti sportivi ad accesso privato rimossi (non solo esclusi dagli indicatori, eliminati dal dataset): **0**
-- **Totale PoI finali nel dataset unificato: 380**
+- **Totale PoI finali nel dataset unificato: 382**
 
 ## 1d. Eventi di TuttaPovo
 
-- Eventi letti: **213**, collegati a un punto della mappa: **168**
+- Eventi letti: **219**, collegati a un punto della mappa: **173**
 - Miniature delle locandine: **30**
 - Eventi senza un luogo riconosciuto (fuori Povo, generici o non luoghi; per collegarli aggiungere una regola in raw_data/eventi_luoghi.csv):
   - Castello del Buonconsiglio
@@ -66,7 +66,7 @@ _Generato automaticamente da `python_pipeline/build_data.py`._
 
 ## 1c. Indirizzi dal civico più vicino (Comune di Trento)
 
-- PoI senza indirizzo prima di questo passaggio: **312**
+- PoI senza indirizzo prima di questo passaggio: **314**
 - Indirizzo assegnato dal civico più vicino (<= 15 m, raggiungibile a piedi): **59**
 - Civici vicini scartati perché non raggiungibili sul grafo pedonale: **12** (da verificare a mano: nelle piazze e nei cortili il grafo OSM non ha i passaggi interni)
   - Fontanella / Piazza G. Manci 5: 12 m in linea d'aria, non raggiungibile
@@ -86,14 +86,13 @@ _Generato automaticamente da `python_pipeline/build_data.py`._
 
 - Panchine eliminate: **129**
 - Altri PoI eliminati (escludere = Sì): **25**
-- Descrizioni della Circoscrizione applicate: **29** (+ 16 link "Approfondisci")
-- Foto attuali: **41**, foto storiche: **6**
-- Foto non collegate: 533-1-2026-Circoscrizione.jpeg, 534-1-2026-Circoscrizione.jpeg
+- Descrizioni della Circoscrizione applicate: **31** (+ 16 link "Approfondisci")
+- Foto attuali: **43**, foto storiche: **6**
 - Foto doppie (file identici): 001-1-2026-Circoscrizione.jpg = 001-1-2025-Circoscrizione.jpg (tenuta la più recente), 133-1-2016-Circoscrizione.jpg = 133-1-2026-Circoscrizione.jpg (tenuta la più recente), 192-1-2026-Circoscrizione.jpg = 192-1-2025-Circoscrizione.jpg (tenuta la più recente), 194-1-2026-Circoscrizione.jpg = 194-1-2025-Circoscrizione.jpg (tenuta la più recente), 196-1-2026-Circoscrizione.jpg = 196-1-2025-Circoscrizione.jpg (tenuta la più recente), 212-1-2026-Circoscrizione.jpg = 212-1-2025-Circoscrizione.jpg (tenuta la più recente), 288-1-2026-Circoscrizione.jpg = 288-1-2025-Circoscrizione.jpg (tenuta la più recente), 331-1-2026-Circoscrizione.jpg = 331-1-2025-Circoscrizione.jpg (tenuta la più recente), 506-1-2026-Circoscrizione.jpg = 506-1-2025-Circoscrizione.jpg (tenuta la più recente), 533-2026-1-Circoscrizione.jpeg = 534-1-2026-Circoscrizione.jpeg (tenuta la più recente), 534-2026-1-Circoscrizione.jpeg = 534-1-2026-Circoscrizione.jpeg (tenuta la più recente)
 
 ## 1b. Mappatura servizi della Circoscrizione (PDF + Google My Maps)
 
-- Voci in `raw_data/mappatura_povo.csv`: **162** -> **86** unite a PoI esistenti, **59** nuovi PoI, **17** senza posizione
+- Voci in `raw_data/mappatura_povo.csv`: **164** -> **86** unite a PoI esistenti, **61** nuovi PoI, **17** senza posizione
 - Foto importate dalla My Maps: **61**
 - Allineamento OSM: le voci con `osm_id` vuoto non hanno (ancora) un corrispondente in OpenStreetMap.
 
@@ -261,6 +260,8 @@ _Generato automaticamente da `python_pipeline/build_data.py`._
 | Luoghi di interesse storico/artistico/naturalistico e fontane | 18 | Piazza di Oltrecastello - via Ronchi | OSM | way/280643517 | nuovo PoI | segnalata dalla Circoscrizione (revisione, riga 531) |
 | Luoghi di interesse storico/artistico/naturalistico e fontane | 19 | Monte Celva | OSM | node/391038683 | nuovo PoI | vetta (natural=peak "Cima Celva"), separata dal sentiero dei cento scalini (2026-11-24) |
 | Percorsi escursionistici | 8 | Sentiero dei cento scalini | OSM | node/1764960513 | nuovo PoI | imbocco in basso (~849 m) dei gradini in galleria "Sentiero 100 scalini" (way/164887380, way/307646413); arrivo node/3128444686 (~870 m). Sentiero diverso dal 419 (confermato 2026-11-24) |
+| Aree sportive | 17 | Tavolo da ping pong Cimirlo | manuale |  | nuovo PoI (assente in OSM) | riga 533 del foglio della Circoscrizione; posizione indicativa: il dataset del Comune "Impianti sportivi ad accesso libero" dà un solo punto per tutto il Parco del Cimirlo (46.070108, 11.185229) |
+| Aree sportive | 18 | Campo da bocce Cimirlo | manuale |  | nuovo PoI (assente in OSM) | riga 534 del foglio della Circoscrizione; posizione indicativa, come sopra |
 
 ## 2. Arricchimento Dati (Wikidata)
 
@@ -276,10 +277,10 @@ _Generato automaticamente da `python_pipeline/build_data.py`._
 
 ## 3. Qualità del Dato
 
-- `orari_apertura` compilato: **50 / 380**
-- `contatti` compilato: **40 / 380**
-- `image_url` compilato: **131 / 380**
-- `accessibilita_disabili` compilato: **41 / 380**
+- `orari_apertura` compilato: **50 / 382**
+- `contatti` compilato: **40 / 382**
+- `image_url` compilato: **133 / 382**
+- `accessibilita_disabili` compilato: **41 / 382**
 
 ## 4. Indice di Classe Civica (ICC) medio per categoria
 
@@ -287,7 +288,7 @@ _Generato automaticamente da `python_pipeline/build_data.py`._
 |---|---|---|---|
 | cross_civic | 1.0 | 90.0 | 75 |
 | residenti | 0.8 | 78.0 | 113 |
-| occasionali | 0.6 | 53.0 | 132 |
+| occasionali | 0.6 | 53.2 | 134 |
 | pendolari | 0.4 | 62.0 | 60 |
 
 ## 5. Anomalie Rilevate

@@ -1712,6 +1712,7 @@ MAPPATURA_KEYWORDS = [
     ('piscina', 'occasionali', 'sport', 'sports_centre', 'Piscina'),
     ('palestra', 'occasionali', 'sports_hall', 'sports_hall', 'Palestra'),
     ('centro sportivo', 'occasionali', 'sport', 'sports_centre', 'Centro Sportivo'),
+    ('bocce', 'occasionali', 'bocce', 'pitch', 'Campo da bocce'),
     ('campo', 'occasionali', 'sport', 'pitch', 'Campo da calcio'),
     ('parco giochi', 'occasionali', 'playground', 'playground', 'Parco Giochi'),
     ('area giochi', 'occasionali', 'playground', 'playground', 'Parco Giochi'),
