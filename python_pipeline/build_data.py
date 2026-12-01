@@ -2411,7 +2411,8 @@ REVISIONE_INPUT = "../raw_data/revisione_circoscrizione.csv"
 REVISIONE_FOTO_DIR = "../raw_data/foto_circoscrizione"
 REVISIONE_FOTO_MAX_PX = 1200
 _REVISIONE_FOTO_RE = re.compile(
-    r'^(?P<n>\d+(?: bis)?)[-_](?P<k>\d+)[-_](?:(?P<s>S)[-_])?(?P<anno>[^-_]+(?: \d+)?)[-_]+(?P<fonte>.+)$'
+    # Separators: "-" as agreed, but "_" and "." also turn up ("455.1.2026-...").
+    r'^(?P<n>\d+(?: bis)?)[-_.](?P<k>\d+)[-_.](?:(?P<s>S)[-_.])?(?P<anno>[^-_.]+(?: \d+)?)[-_]+(?P<fonte>.+)$'
 )
 
 
